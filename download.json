@@ -3,50 +3,50 @@
     "android": {
       "tennisi": {
         "kg": {
-          "version": "26.12.10",
-          "url": "https://apk.tennisi.pro/tennisi-pro-26.12.10.134300.apk"
+          "version": "26.11.25",
+          "url": "https://apk.tennisi.pro/tennisi-pro-26.11.25.1325.apk"
         },
         "kz": {
-          "version": "26.12.10",
-          "url": "https://apk.tennisi.pro/tennisi-pro-26.12.10.134300.apk"
+          "version": "26.11.25",
+          "url": "https://apk.tennisi.pro/tennisi-pro-26.11.25.1325.apk"
         },
         "uz": {
-          "version": "26.12.10",
-          "url": "https://apk.tennisi.pro/tennisi-pro-26.12.10.134300.apk"
+          "version": "26.11.25",
+          "url": "https://apk.tennisi.pro/tennisi-pro-26.11.25.1325.apk"
         },
         "ru": {
-          "version": "26.12.10",
-          "url": "https://apk.tbet.tennisi.services/tbet-26.12.10.134300.apk"
+          "version": "26.11.27",
+          "url": "https://apk.tbet.tennisi.services/tbet-26.11.27.1329.apk"
         }
       },
       "chesnok": {
         "kg": {
-          "version": "26.12.10",
-          "url": "https://apk.chesnok.bet/chesnok-bet-26.12.10.134300.apk"
+          "version": "26.11.25",
+          "url": "https://apk.chesnok.bet/chesnok-bet-26.11.25.1325.apk"
         },
         "kz": {
-          "version": "26.12.10",
-          "url": "https://apk.chesnok.bet/chesnok-bet-26.12.10.134300.apk"
+          "version": "26.11.25",
+          "url": "https://apk.chesnok.bet/chesnok-bet-26.11.25.1325.apk"
         },
         "uz": {
-          "version": "26.12.10",
-          "url": "https://apk.chesnok.bet/chesnok-bet-26.12.10.134300.apk"
+          "version": "26.11.25",
+          "url": "https://apk.chesnok.bet/chesnok-bet-26.11.25.1325.apk"
         },
         "world": {
-          "version": "26.12.10",
-          "url": "https://apk.chesnok.bet/chesnok-world-26.12.10.134300.apk"
+          "version": "26.11.25",
+          "url": "https://apk.chesnok.bet/chesnok-world-26.11.25.1325.apk"
         }
       },
       "komyob": {
         "tj": {
-          "version": "26.12.10",
-          "url": "https://apk.komyob.bet/komyob-tj-26.12.10.134300.apk"
+          "version": "26.11.25",
+          "url": "https://apk.komyob.bet/komyob-tj-26.11.25.1325.apk"
         }
       },
       "oinabet": {
         "kz": {
-          "version": "26.12.10",
-          "url": "https://apk.oinabet.kz/oinabet-kz-26.12.10.134300.apk"
+          "version": "26.11.25",
+          "url": "https://apk.oinabet.kz/oinabet-kz-26.11.25.1325.apk"
         }
       }
     },
